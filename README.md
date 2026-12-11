@@ -70,12 +70,12 @@ Repository: [FractalCloud](https://github.com/Yuzhe-Fu/FractalCloud)
 ## Citation
 
 ```tex
-@article{fu2026flashfps,
+@inproceedings{fu2026flashfps,
   title={FlashFPS: Efficient Farthest Point Sampling for Large-Scale Point Clouds via Pruning and Caching},
-  author={Fu, Yuzhe and Ye, Hancheng and Guo, Cong and Zhang, Junyao and Wang, Qinsi and Lin, Yueqian and Zhou, Changchun and Li, Hai Helen and Chen, Yiran},
-  journal={arXiv preprint arXiv:2604.17720},
-  year={2026},
-  doi={10.48550/arXiv.2604.17720},
+  author={Fu, Yuzhe and Ye, Hancheng and Guo, Cong and Zhang, Junyao and Wang, Qinsi and Lin, Yueqian and Zhou, Changchun and Li, Hai and Chen, Yiran},
+  booktitle={Proceedings of the 63rd ACM/IEEE Design Automation Conference},
+  pages={1--7},
+  year={2026}
 }
 ```
 
